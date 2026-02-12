@@ -39,6 +39,15 @@ This project was developed as an academic assignment to demonstrate GUI developm
 🧩 Object-Oriented Programming principles
 
 ---
+# 🕒 Stopwatch App
+
+### Screenshots
+
+![Stopwatch Live 1](StopwatchLive1.png)
+
+![Stopwatch Live 2](StopwatchLive2.png)
+
+---
 ## 📚 Author
 
 Abdullah Aamir
